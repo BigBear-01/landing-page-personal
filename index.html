@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mie Aceh Titi Bobrok - Legenda Kuliner Medan</title>
+    <meta name="description" content="Restoran Mie Aceh Titi Bobrok di Medan. Terkenal dengan Mie Aceh Udang Daging, Martabak Mesir, dan Kopi Sanger. Rating 4.3 dari 9.900+ ulasan.">
+    
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Tailwind Config for Custom Colors/Fonts -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            50: '#fff7ed',
+                            100: '#ffedd5',
+                            500: '#f97316',
+                            600: '#ea580c',
+                            700: '#c2410c',
+                            900: '#7c2d12',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Styles for styling touches not easily done with utility classes */
+        .hero-pattern {
+            background-color: #1a1a1a;
+            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?q=80&w=1920&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .text-gradient {
+            background: linear-gradient(to right, #f97316, #fbbf24);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-primary-50 text-gray-800 font-sans antialiased overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="text-2xl font-bold text-white tracking-tight flex items-center gap-2">
+                        <i class="fa-solid fa-bowl-food text-primary-500"></i>
+                        <span>Mie Aceh <span class="text-primary-500">Titi Bobrok</span></span>
+                    </a>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center text-white font-medium" id="nav-links">
+                    <a href="#beranda" class="hover:text-primary-500 transition-colors">Beranda</a>
+                    <a href="#info" class="hover:text-primary-500 transition-colors">Info</a>
+                    <a href="#menu" class="hover:text-primary-500 transition-colors">Menu Populer</a>
+                    <a href="#ulasan" class="hover:text-primary-500 transition-colors">Ulasan</a>
+                    <a href="#lokasi" class="px-5 py-2 bg-primary-600 hover:bg-primary-700 text-white rounded-full transition-all shadow-lg hover:shadow-primary-500/50">Kunjungi Kami</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-white hover:text-primary-500 focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-xl absolute w-full rounded-b-2xl transition-all">
+            <div class="px-4 pt-2 pb-6 space-y-2 flex flex-col font-medium text-gray-800">
+                <a href="#beranda" class="block px-3 py-3 hover:bg-primary-50 hover:text-primary-600 rounded-lg">Beranda</a>
+                <a href="#info" class="block px-3 py-3 hover:bg-primary-50 hover:text-primary-600 rounded-lg">Info</a>
+                <a href="#menu" class="block px-3 py-3 hover:bg-primary-50 hover:text-primary-600 rounded-lg">Menu Populer</a>
+                <a href="#ulasan" class="block px-3 py-3 hover:bg-primary-50 hover:text-primary-600 rounded-lg">Ulasan</a>
+                <a href="#lokasi" class="block px-3 py-3 mt-2 text-center bg-primary-600 text-white rounded-lg font-bold">Kunjungi Kami</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="hero-pattern min-h-[90vh] flex items-center pt-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full text-center md:text-left">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 bg-white/10 backdrop-blur-md rounded-full text-white/90 text-sm font-medium border border-white/20 mb-4">
+                        <i class="fa-solid fa-star text-yellow-400"></i>
+                        <span>4.3 (9.958 Ulasan)</span>
+                        <span class="mx-1">•</span>
+                        <span>Legenda Kuliner Medan</span>
+                    </div>
+                    
+                    <h1 class="text-5xl md:text-6xl lg:text-7xl font-extrabold text-white leading-tight">
+                        Cita Rasa <br>
+                        <span class="text-gradient">Mie Aceh Asli</span><br>
+                        di Setiap Suapan
+                    </h1>
+                    
+                    <p class="text-lg md:text-xl text-gray-300 max-w-lg mx-auto md:mx-0">
+                        Nikmati racikan bumbu rahasia legendaris kami. Mulai dari Mie Aceh Kepiting, Udang, hingga Martabak Mesir yang menggugah selera.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start pt-4">
+                        <a href="#menu" class="px-8 py-4 bg-primary-600 hover:bg-primary-700 text-white rounded-full font-bold text-lg transition-all shadow-[0_0_20px_rgba(234,88,12,0.4)] hover:-translate-y-1">
+                            Lihat Menu
+                        </a>
+                        <a href="#lokasi" class="px-8 py-4 bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/30 text-white rounded-full font-bold text-lg transition-all flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-location-dot"></i> Rute Lokasi
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Floating Info Badge on Desktop -->
+                <div class="hidden md:flex justify-end">
+                    <div class="bg-white p-6 rounded-2xl shadow-2xl max-w-sm rotate-3 hover:rotate-0 transition-transform duration-300">
+                        <img src="/Picture/miacehudang.png" alt="Mie Aceh Spesial" class="rounded-xl w-full object-cover mb-4 shadow-md">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h3 class="font-bold text-gray-800 text-lg">Mie Aceh Udang Daging</h3>
+                                <p class="text-primary-600 font-bold mt-1">Rp 25.000 - 50.000</p>
+                            </div>
+                            <div class="bg-green-100 text-green-700 p-2 rounded-full">
+                                <i class="fa-solid fa-leaf text-sm"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Wave shape divider -->
+        <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-none">
+            <svg class="relative block w-full h-[50px] md:h-[100px]" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118,130.83,121.72,192.7,109.13,235.9,100.28,279.17,77.3,321.39,56.44Z" class="fill-primary-50"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Quick Info Cards -->
+    <section id="info" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-20 -mt-8 md:-mt-16 mb-20">
+        <div class="grid md:grid-cols-3 gap-6">
+            <!-- Card 1 -->
+            <div class="bg-white rounded-2xl p-6 shadow-xl border border-gray-100 flex items-start gap-4 transform hover:-translate-y-2 transition-transform duration-300">
+                <div class="w-12 h-12 bg-primary-100 text-primary-600 rounded-full flex items-center justify-center flex-shrink-0 text-xl">
+                    <i class="fa-solid fa-clock"></i>
+                </div>
+                <div>
+                    <h3 class="font-bold text-gray-900 text-lg mb-1">Jam Buka</h3>
+                    <p class="text-gray-600 text-sm">Buka Setiap Hari<br><span class="font-semibold text-green-600">Buka</span> · Tutup pukul 22.30</p>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="bg-white rounded-2xl p-6 shadow-xl border border-gray-100 flex items-start gap-4 transform hover:-translate-y-2 transition-transform duration-300">
+                <div class="w-12 h-12 bg-primary-100 text-primary-600 rounded-full flex items-center justify-center flex-shrink-0 text-xl">
+                    <i class="fa-solid fa-utensils"></i>
+                </div>
+                <div>
+                    <h3 class="font-bold text-gray-900 text-lg mb-1">Layanan</h3>
+                    <ul class="text-gray-600 text-sm space-y-1">
+                        <li><i class="fa-solid fa-check text-green-500 mr-2"></i>Makan di tempat</li>
+                        <li><i class="fa-solid fa-check text-green-500 mr-2"></i>Bawa pulang</li>
+                        <li><i class="fa-solid fa-check text-green-500 mr-2"></i>Antar tanpa bertemu</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="bg-white rounded-2xl p-6 shadow-xl border border-gray-100 flex items-start gap-4 transform hover:-translate-y-2 transition-transform duration-300">
+                <div class="w-12 h-12 bg-primary-100 text-primary-600 rounded-full flex items-center justify-center flex-shrink-0 text-xl">
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+                <div>
+                    <h3 class="font-bold text-gray-900 text-lg mb-1">Hubungi Kami</h3>
+                    <p class="text-gray-600 text-sm mb-2">Pesan sekarang untuk dine-in atau takeaway.</p>
+                    <a href="tel:082163747015" class="text-primary-600 font-bold hover:text-primary-700 flex items-center gap-2">
+                        0821-6374-7015 <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-primary-600 font-bold tracking-wider uppercase text-sm">Pilihan Favorit</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 mt-2 mb-4">Menu & Sorotan Populer</h2>
+                <div class="w-24 h-1 bg-primary-500 mx-auto rounded-full"></div>
+                <p class="mt-4 text-gray-600 max-w-2xl mx-auto">Tersedia aneka pilihan mie aceh. Bisa pesan pakai udang, kepiting & daging sesuai selera Anda. Tersedia tingkat kepedasan sesuai request.</p>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-5">
+                <!-- Menu Item 1 -->
+                <div class="bg-primary-50 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow group">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="Picture/miacehudang.png" alt="Mie Aceh Udang" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute top-4 right-4 bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg">Populer</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-gray-900 text-xl mb-2">Mie Aceh Udang Daging Kuah</h3>
+                        <p class="text-gray-600 text-sm mb-4 line-clamp-2">Perpaduan kuah rempah kental dengan udang segar dan potongan daging empuk.</p>
+                        <div class="flex justify-between items-center mt-auto">
+                            <span class="font-bold text-primary-700 text-lg">Rp 35.000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 2 -->
+                <div class="bg-primary-50 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow group">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="Picture/martabakmesir.png" alt="Martabak Mesir" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-gray-900 text-xl mb-2">Martabak Mesir</h3>
+                        <p class="text-gray-600 text-sm mb-4 line-clamp-2">Martabak gurih dengan isian daging cincang berlimpah dan cocolan kuah cuko pedas segar.</p>
+                        <div class="flex justify-between items-center mt-auto">
+                            <span class="font-bold text-primary-700 text-lg">Rp 25.000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 3 -->
+                <div class="bg-primary-50 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow group">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="/Picture/kopi-sanger.jpg" alt="Kopi Sanger" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-gray-900 text-xl mb-2">Kopi Sanger & TST</h3>
+                        <p class="text-gray-600 text-sm mb-4 line-clamp-2">Pilihan minuman khas: Kopi Sanger (susu saring) atau Teh Susu Telor penambah stamina.</p>
+                        <div class="flex justify-between items-center mt-auto">
+                            <span class="font-bold text-primary-700 text-lg">Rp 15.000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 4 -->
+                <div class="bg-primary-50 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow group">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="/Picture/rujakbuah.jpg" alt="Rujak Buah Segar" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute top-4 right-4 bg-green-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg">Tersedia</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-gray-900 text-xl mb-2">Rujak Buah Segar</h3>
+                        <p class="text-gray-600 text-sm mb-4 line-clamp-2">Pencuci mulut sempurna! Buah-buahan segar dengan bumbu kacang kental pedas manis.</p>
+                        <div class="flex justify-between items-center mt-auto">
+                            <span class="font-bold text-primary-700 text-lg">Rp 20.000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-5">
+                <!-- Menu Item 5 -->
+                <div class="bg-primary-50 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow group">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="/Picture/ifumie.png" alt="Ifumie CPC" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute top-4 right-4 bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg">Populer</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-gray-900 text-xl mb-2">Ifumie CPC</h3>
+                        <p class="text-gray-600 text-sm mb-4 line-clamp-2">Ifumie dengan rempah tradisional yang kaya rasa dan dipadukan dengan topping daging yang berlimpah</p>
+                        <div class="flex justify-between items-center mt-auto">
+                            <span class="font-bold text-primary-700 text-lg">Rp 24.000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 6 -->
+                <div class="bg-primary-50 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow group">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="/Picture/mietiaw.jpg" alt="Mie Tiaw" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-gray-900 text-xl mb-2">Mie Tiaw</h3>
+                        <p class="text-gray-600 text-sm mb-4 line-clamp-2">Mie Tiaw dengan bumbu rempah tradisional, rasa penuh kenikmatan.</p>
+                        <div class="flex justify-between items-center mt-auto">
+                            <span class="font-bold text-primary-700 text-lg">Rp 15.000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 7 -->
+                <div class="bg-primary-50 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow group">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="/Picture/ayampenyet.png " alt="Ayam Penyet" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-gray-900 text-xl mb-2">Ayam Penyet</h3>
+                        <p class="text-gray-600 text-sm mb-4 line-clamp-2">Paket nasi dan ayam penyet dengan porsi jumbo, terlaris untuk anak kuliahan</p>
+                        <div class="flex justify-between items-center mt-auto">
+                            <span class="font-bold text-primary-700 text-lg">Rp 12.000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 8 -->
+                <div class="bg-primary-50 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow group">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="/Picture/roticanaikari.jpg" alt="Canai Kari" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute top-4 right-4 bg-green-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg">Tersedia</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-gray-900 text-xl mb-2">Canai Kari</h3>
+                        <p class="text-gray-600 text-sm mb-4 line-clamp-2">Roti Canai khas india dengan perpaduan kuah kari berempah, kelezatan disetiap gigitan</p>
+                        <div class="flex justify-between items-center mt-auto">
+                            <span class="font-bold text-primary-700 text-lg">Rp 17.000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <button class="px-8 py-3 border-2 border-primary-600 text-primary-600 font-bold rounded-full hover:bg-primary-600 hover:text-white transition-colors">
+                    Lihat Menu Lainnya (Sate, Nasi Goreng, Jus)
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="ulasan" class="py-16 bg-primary-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-2">Apa Kata Pengunjung</h2>
+                    <div class="flex items-center gap-3">
+                        <div class="flex text-yellow-400 text-xl">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <span class="text-2xl font-bold text-gray-900">4.3</span>
+                        <span class="text-gray-500">(dari 9.958 ulasan Google)</span>
+                    </div>
+                </div>
+                <button class="mt-4 md:mt-0 text-primary-600 font-bold hover:underline">Tulis Ulasan <i class="fa-solid fa-pencil ml-1"></i></button>
+            </div>
+
+            <!-- Review Tags -->
+            <div class="flex flex-wrap gap-2 mb-8">
+                <span class="px-4 py-1.5 bg-white border border-gray-200 rounded-full text-sm text-gray-700 font-medium"><i class="fa-solid fa-check text-green-500 mr-1"></i> udang (90)</span>
+                <span class="px-4 py-1.5 bg-white border border-gray-200 rounded-full text-sm text-gray-700 font-medium"><i class="fa-solid fa-check text-green-500 mr-1"></i> martabak (77)</span>
+                <span class="px-4 py-1.5 bg-white border border-gray-200 rounded-full text-sm text-gray-700 font-medium"><i class="fa-solid fa-check text-green-500 mr-1"></i> masakan (69)</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 relative">
+                    <i class="fa-solid fa-quote-right text-4xl text-primary-100 absolute top-6 right-6"></i>
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 font-bold text-xl">E</div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">Eaz</h4>
+                            <p class="text-xs text-gray-500">Local Guide · 163 ulasan</p>
+                        </div>
+                    </div>
+                    <div class="flex text-yellow-400 text-sm mb-3">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 text-sm italic">"Mie nya legend memang enak. Tapi kemarin kesana risolnya udah gak layak konsumsi isiannya sdh basi. Ada pancake duriannya 15k..."</p>
+                    <p class="text-xs text-gray-400 mt-4">2 bulan lalu</p>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 relative">
+                    <i class="fa-solid fa-quote-right text-4xl text-primary-100 absolute top-6 right-6"></i>
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center text-green-600 font-bold text-xl">S</div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">Syihabuddin</h4>
+                            <p class="text-xs text-gray-500">Local Guide · 47 ulasan</p>
+                        </div>
+                    </div>
+                    <div class="flex text-yellow-400 text-sm mb-3">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 text-sm italic">"Mie Acehnya mantabbb. Kalau tidak tahan pedas, sebaiknya pesan dulu, karena kalau tidak, akan dibuat reguler (pedas). Bisa tambah Kepiting atau udang atau cumi..."</p>
+                    <p class="text-xs text-gray-400 mt-4">2 bulan lalu</p>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 relative">
+                    <i class="fa-solid fa-quote-right text-4xl text-primary-100 absolute top-6 right-6"></i>
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center text-purple-600 font-bold text-xl">E</div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">Eni Eni</h4>
+                            <p class="text-xs text-gray-500">Local Guide · 159 ulasan</p>
+                        </div>
+                    </div>
+                    <div class="flex text-yellow-400 text-sm mb-3">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 text-sm italic">"Memang enak. Sesuai sama ulasan2nya, mie acehnya sedep mantep, kuahnya pas. Martabak mesirnya enak banget. Pelayanannya cepet walaupun tempatnya standar. Harga murah"</p>
+                    <p class="text-xs text-gray-400 mt-4">4 minggu lalu</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="lokasi" class="py-16 bg-white border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-extrabold text-gray-900 mb-6">Kunjungi Kedai Kami</h2>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="mt-1 bg-primary-100 w-10 h-10 rounded-full flex items-center justify-center text-primary-600 flex-shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900 text-lg">Alamat</h4>
+                                <p class="text-gray-600">Jl. Setia Budi No.17 D, Sei Sikambing B, Kec. Medan Sunggal,<br>Kota Medan, Sumatera Utara 20122</p>
+                                <p class="text-xs text-gray-400 mt-1">Plus Code: HJMV+G2 Sei Sikambing B</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="mt-1 bg-primary-100 w-10 h-10 rounded-full flex items-center justify-center text-primary-600 flex-shrink-0">
+                                <i class="fa-solid fa-clock"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900 text-lg">Jam Operasional</h4>
+                                <p class="text-gray-600">Setiap Hari: <span class="font-bold text-gray-800">Buka hingga 22.30 WIB</span></p>
+                                <p class="text-sm text-gray-500 mt-1"><i class="fa-solid fa-chart-simple text-primary-500 mr-1"></i> Jam Ramai: Biasanya hari Rabu jam 18:00 - 21:00</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="mt-1 bg-primary-100 w-10 h-10 rounded-full flex items-center justify-center text-primary-600 flex-shrink-0">
+                                <i class="fa-solid fa-wallet"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900 text-lg">Estimasi Harga</h4>
+                                <p class="text-gray-600">Rp 25.000 – Rp 50.000 per orang</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 flex gap-4">
+                        <a href="https://maps.google.com/?q=Mie+Aceh+Titi+Bobrok+Medan" target="_blank" class="px-6 py-3 bg-primary-600 text-white rounded-lg font-bold hover:bg-primary-700 transition shadow-lg flex items-center gap-2">
+                            <i class="fa-solid fa-map-location-dot"></i> Buka di Maps
+                        </a>
+                        <button onclick="copyToClipboard('082163747015')" class="px-6 py-3 bg-white border-2 border-gray-200 text-gray-700 rounded-lg font-bold hover:bg-gray-50 transition flex items-center gap-2">
+                            <i class="fa-solid fa-copy"></i> Salin Nomor
+                        </button>
+                    </div>
+                    <!-- Notification for copy -->
+                    <div id="copy-notification" class="hidden mt-2 text-green-600 text-sm font-medium transition-opacity">
+                        <i class="fa-solid fa-check-circle mr-1"></i> Nomor telepon berhasil disalin!
+                    </div>
+                </div>
+
+                <!-- Google Maps Embed -->
+                <div class="h-96 rounded-2xl overflow-hidden shadow-xl border-4 border-white bg-gray-200 relative">
+                    <iframe 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        loading="lazy" 
+                        allowfullscreen 
+                        src="https://maps.google.com/maps?q=Mie%20Aceh%20Titi%20Bobrok,%20Jl.%20Setia%20Budi%20No.17%20D,%20Sei%20Sikambing%20B,%20Medan&t=&z=15&ie=UTF8&iwloc=&output=embed">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-12 pb-6 border-t-4 border-primary-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-bowl-food text-3xl text-primary-500"></i>
+                    <div>
+                        <h3 class="text-xl font-bold tracking-wider">Mie Aceh Titi Bobrok</h3>
+                        <p class="text-gray-400 text-sm">Restoran Mie Legendaris di Medan</p>
+                    </div>
+                </div>
+                
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-primary-600 hover:text-white transition-colors">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-primary-600 hover:text-white transition-colors">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-primary-600 hover:text-white transition-colors">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="mt-8 pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
+                <p>&copy; 2026 Mie Aceh Titi Bobrok. Hak Cipta Dilindungi.</p>
+                <div class="flex gap-4 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white">Kebijakan Privasi</a>
+                    <a href="#" class="hover:text-white">Syarat & Ketentuan</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Scripts -->
+    <script>
+        // Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        const navLinks = document.getElementById('nav-links');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                navbar.classList.add('bg-white', 'shadow-md');
+                navbar.classList.remove('bg-transparent', 'py-2');
+                // Change text color to dark
+                const links = navLinks.querySelectorAll('a:not(.bg-primary-600)');
+                links.forEach(link => {
+                    link.classList.remove('text-white');
+                    link.classList.add('text-gray-800');
+                });
+                // Logo color
+                navbar.querySelector('.text-2xl').classList.remove('text-white');
+                navbar.querySelector('.text-2xl').classList.add('text-gray-900');
+                
+                // Mobile btn
+                document.getElementById('mobile-menu-btn').classList.remove('text-white');
+                document.getElementById('mobile-menu-btn').classList.add('text-gray-900');
+                
+            } else {
+                navbar.classList.remove('bg-white', 'shadow-md');
+                navbar.classList.add('bg-transparent', 'py-2');
+                
+                // Change text color back to white
+                const links = navLinks.querySelectorAll('a:not(.bg-primary-600)');
+                links.forEach(link => {
+                    link.classList.remove('text-gray-800');
+                    link.classList.add('text-white');
+                });
+                // Logo color
+                navbar.querySelector('.text-2xl').classList.remove('text-gray-900');
+                navbar.querySelector('.text-2xl').classList.add('text-white');
+                
+                // Mobile btn
+                document.getElementById('mobile-menu-btn').classList.remove('text-gray-900');
+                document.getElementById('mobile-menu-btn').classList.add('text-white');
+            }
+        });
+
+        // Mobile Menu Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on click
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Copy to clipboard helper
+        function copyToClipboard(text) {
+            const tempInput = document.createElement('input');
+            tempInput.value = text;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            
+            try {
+                document.execCommand('copy');
+                const notif = document.getElementById('copy-notification');
+                notif.classList.remove('hidden');
+                setTimeout(() => {
+                    notif.classList.add('hidden');
+                }, 3000);
+            } catch (err) {
+                console.error('Failed to copy text', err);
+            }
+            
+            document.body.removeChild(tempInput);
+        }
+    </script>
+</body>
+</html>
